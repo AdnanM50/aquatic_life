@@ -258,3 +258,41 @@ body {
   animation: oceanic-glow 7s ease-in-out infinite;
 }
 
+/* Infinite Brand Marquee Tracks (LTR & RTL) */
+@keyframes marquee-line-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+@keyframes marquee-line-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-ltr-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-line-ltr 28s linear infinite;
+}
+
+.marquee-rtl-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-line-rtl 28s linear infinite;
+}
+
+.marquee-ltr-track:hover,
+.marquee-rtl-track:hover {
+  animation-play-state: paused;
+}
+

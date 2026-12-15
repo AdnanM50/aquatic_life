@@ -4,6 +4,7 @@ import AboutSection from '@/components/AboutSection';
 import BrandSection from '@/components/BrandSection';
 import CategoriesSection from '@/components/CategoriesSection';
 import ProductsSection from '@/components/ProductsSection';
+import PromoMarketingSection from '@/components/PromoMarketingSection';
 import ReviewsSection from '@/components/ReviewsSection';
 // import Footer from '@/components/Footer';
 
@@ -16,6 +17,7 @@ export default function Home() {
       <AboutSection />
       <BrandSection />
       <ProductsSection />
+      <PromoMarketingSection />
       <ReviewsSection />
       {/* <Footer /> */}
     </main>

@@ -162,42 +162,6 @@ export default function BrandSection() {
       id="brands"
       className="relative w-full bg-white text-slate-900 scroll-mt-12 overflow-hidden select-none -mt-[1px]"
     >
-      {/* Dynamic Keyframes to guarantee Left-to-Right & Right-to-Left Infinite Motion */}
-      <style>{`
-        @keyframes marquee-line-ltr {
-          0% {
-            transform: translate3d(-50%, 0, 0);
-          }
-          100% {
-            transform: translate3d(0%, 0, 0);
-          }
-        }
-        @keyframes marquee-line-rtl {
-          0% {
-            transform: translate3d(0%, 0, 0);
-          }
-          100% {
-            transform: translate3d(-50%, 0, 0);
-          }
-        }
-        .marquee-ltr-track {
-          display: flex;
-          width: max-content;
-          will-change: transform;
-          animation: marquee-line-ltr 28s linear infinite;
-        }
-        .marquee-rtl-track {
-          display: flex;
-          width: max-content;
-          will-change: transform;
-          animation: marquee-line-rtl 28s linear infinite;
-        }
-        .marquee-ltr-track:hover,
-        .marquee-rtl-track:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
-
       {/* 1. TOP SEAMLESS WAVE DIVIDER: From dark AboutSection into White Brand Section */}
       <div className="relative w-full overflow-hidden leading-none pointer-events-none z-10 bg-[#02050f]">
         <svg

@@ -142,6 +142,7 @@ export default function Navbar() {
           {[
             { label: 'Home', href: '#', active: true },
             { label: 'Products', href: '#products' },
+            { label: 'Offer', href: '#promo-sale' },
             { label: 'Categories', href: '#categories' },
             { label: 'About Us', href: '#about' },
             { label: 'Brands', href: '#brands' },
@@ -350,6 +351,7 @@ export default function Navbar() {
           {[
             { label: 'Home', href: '#' },
             { label: 'Products', href: '#products' },
+            { label: 'Special Offer (40% Off)', href: '#promo-sale' },
             { label: 'Categories', href: '#categories' },
             { label: 'About Us', href: '#about' },
             { label: 'Brands', href: '#brands' },

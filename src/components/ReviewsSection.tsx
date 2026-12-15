@@ -148,7 +148,7 @@ export default function ReviewsSection() {
   return (
     <section
       id="reviews"
-      className="relative z-20 w-full bg-white text-slate-900 pt-16 sm:pt-24 pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 border-t border-slate-200/80 overflow-hidden"
+      className="relative z-20 w-full bg-white text-slate-900 pt-16 sm:pt-24 pb-24 sm:pb-32 px-6 sm:px-12 lg:px-20 overflow-hidden -mt-[1px]"
     >
       {/* Oceanic Ambient Light Glows matching site vibe */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
